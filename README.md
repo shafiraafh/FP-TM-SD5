@@ -40,6 +40,12 @@ python train.py --csv "data/raw/PRDECT-ID Dataset.csv" --k 5
 streamlit run app.py
 ```
 
+## Dashboard
+`app.py` (halaman) dan `ui.py` (tema, CSS, komponen) membentuk dashboard lima halaman:
+Overview, Cluster Exploration, Review Analyzer (satu ulasan dan unggah CSV), Model Evaluation, dan Data Explorer.
+Dashboard hanya membaca `models/artifacts.joblib`, `data/processed/clustered.csv`, dan `results.csv`; tidak ada training ulang.
+Tema ada di `.streamlit/config.toml`. Fitur yang dihitung sekali disimpan di `data/processed/features.npz` (tidak di-commit).
+
 ## Skenario pengujian
 | Kode | Skenario | Penanggung jawab |
 |---|---|---|

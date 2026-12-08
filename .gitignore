@@ -9,3 +9,4 @@ venv/
 # dataset mentah tidak di-commit (unduh dari Mendeley, lihat README)
 data/raw/*
 !data/raw/.gitkeep
+data/processed/features.npz
