@@ -1,0 +1,1 @@
+scenario,run_by,preprocessing,features,reducer,algorithm,k,seed,n_docs,silhouette,davies_bouldin,nmi_emotion,ari_emotion,nmi_sentiment,ari_sentiment,nmi_category,ari_category,notes
