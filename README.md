@@ -5,9 +5,9 @@ pipeline TF-IDF → LSA → K-Means, dievaluasi dengan metrik internal dan ekste
 (ground truth: Emotion, Sentiment, Category), serta prototipe Streamlit.
 
 ## Anggota
-| Nama | NRP | Peran |
-|---|---|---|
-| ... | ... | ... |
+| Shafira Fajriyatul Hasanah|5052241011|
+| Alycia Zada | 5052241034 |
+| Annisa Maulida | 5052241038 |
 
 ## Dataset
 - Nama: PRDECT-ID Dataset (5.400 ulasan, 29 kategori, Tokopedia)
