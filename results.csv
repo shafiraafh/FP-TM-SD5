@@ -1,1 +1,16 @@
-scenario,run_by,preprocessing,features,reducer,algorithm,k,seed,n_docs,silhouette,davies_bouldin,nmi_emotion,ari_emotion,nmi_sentiment,ari_sentiment,nmi_category,ari_category,notes
+scenario,run_by,variant,preprocessing,features,algorithm,params,seed,n_docs,n_features,val_accuracy,val_macro_f1,test_accuracy,test_macro_f1,notes
+S1,Shafira,P1,case folding saja,TF-IDF (1-2),Logistic Regression,"C=10, min_df=3",42,5237,4665,0.9504,0.9502,0.9593,0.9592,
+S1,Shafira,P2,P1 + cleaning,TF-IDF (1-2),Logistic Regression,"C=10, min_df=3",42,5237,4668,0.9517,0.9515,0.9644,0.9643,
+S1,Shafira,P3,P2 + normalisasi slang,TF-IDF (1-2),Logistic Regression,"C=10, min_df=3",42,5237,4692,0.9529,0.9528,0.9656,0.9656,
+S1,Shafira,P4,P3 + stopword removal (negasi dipertahankan),TF-IDF (1-2),Logistic Regression,"C=10, min_df=3",42,5237,3908,0.9580,0.9579,0.9631,0.9630,pipeline utama
+S1,Shafira,P5,P4 + stemming Sastrawi,TF-IDF (1-2),Logistic Regression,"C=10, min_df=3",42,5237,3809,0.9529,0.9528,0.9656,0.9656,
+S1,Shafira,P6,P4 tanpa mempertahankan negasi,TF-IDF (1-2),Logistic Regression,"C=10, min_df=3",42,5237,3653,0.9377,0.9375,0.9313,0.9311,negasi dibuang
+S2,Alycia,F1,P4,BoW (1-1),Logistic Regression,"C=10, min_df=3",42,5237,2009,0.9504,0.9503,0.9466,0.9465,
+S2,Alycia,F2,P4,BoW (1-2),Logistic Regression,"C=10, min_df=3",42,5237,3908,0.9517,0.9516,0.9580,0.9580,
+S2,Alycia,F3,P4,TF-IDF (1-1),Logistic Regression,"C=10, min_df=3",42,5237,2009,0.9517,0.9515,0.9606,0.9605,
+S2,Alycia,F4,P4,TF-IDF (1-2),Logistic Regression,"C=10, min_df=3",42,5237,3908,0.9580,0.9579,0.9631,0.9630,konfigurasi utama
+S2,Alycia,F5,P4,TF-IDF (2-2),Logistic Regression,"C=10, min_df=3",42,5237,1899,0.8830,0.8821,0.8982,0.8975,bigram saja
+S3,Annisa,LR,P4,TF-IDF (1-2),Logistic Regression,"C=10, class_weight=None, min_df=3",42,5237,3908,0.9580,0.9579,0.9631,0.9630,model terpilih (Macro F1 validasi tertinggi); 40 konfigurasi
+S3,Annisa,SVM,P4,TF-IDF (1-2),SVM (Linear),"C=1, class_weight=None, min_df=2",42,5237,,,0.9554,0.9644,0.9643,32 konfigurasi
+S3,Annisa,NB,P4,TF-IDF (1-2),Multinomial Naive Bayes,"alpha=2.0, min_df=2",42,5237,,,0.9489,0.9542,0.9540,20 konfigurasi
+S3,Annisa,RF,P4,TF-IDF (1-2),Random Forest,"n_estimators=300, max_depth=None, min_samples_leaf=1, min_df=2",42,5237,,,0.9426,0.9275,0.9275,16 konfigurasi
